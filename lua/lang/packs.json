@@ -151,8 +151,7 @@
 			"stylelint_lsp",
 			"svelte",
 			"tailwindcss",
-			"tsgo",
-			"vtsls",
+			"tsc",
 			"vue_ls"
 		],
 		"linters": {
@@ -192,7 +191,7 @@
 	"shell": {
 		"mason": ["shfmt", "shellcheck", "bash-language-server"],
 		"servers": ["bashls"],
-		"treesitter": ["bash", "tmux"],
+		"treesitter": ["bash"],
 		"linters": { "sh": ["shellcheck"], "zsh": ["zsh"] },
 		"formatters": { "sh": ["shfmt"], "zsh": ["shfmt"], "zshrc": ["shfmt"] }
 	},

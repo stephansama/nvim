@@ -11,10 +11,12 @@ vim.g.maplocalleader = constants.LEADER
 
 vim.o.fillchars = [[eob: ,fold: ,foldopen:,foldsep: ,foldclose:]]
 vim.o.list = true
+vim.o.exrc = true
 vim.o.listchars = "tab:│ ,trail:·"
+vim.o.cmdheight = 0
 vim.o.scrolloff = 999
 vim.o.shiftwidth = 4
-vim.o.cmdheight = 0
+
 vim.opt.clipboard = "unnamedplus" -- use system clipboard
 vim.opt.conceallevel = 1
 vim.opt.confirm = true
@@ -33,5 +35,6 @@ vim.opt.termguicolors = true
 vim.opt.undofile = true
 vim.opt.undolevels = 10000
 vim.opt.wildmode = "longest:full,full"
+
 vim.wo.number = true
 vim.wo.relativenumber = true
